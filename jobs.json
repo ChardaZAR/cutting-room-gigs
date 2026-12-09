@@ -1,5 +1,5 @@
 {
-  "sweepDate": "8 Dec 2026",
+  "sweepDate": "9 Dec 2026",
   "jobs": [
     {
       "id": "dj-division50-freelance-video-ed",
@@ -16,7 +16,7 @@
       "pay": "",
       "notes": "Video Editing Short-form Video Audio Editing Motion Graphics Freelance Video Editor Division50 is a marketing agency producing short-form video for agency and client campaigns. We’re looking for a fre",
       "publishedAt": "2026-12-08T12:00:00+00:00",
-      "posted": "Posted 2h ago · 8 Dec",
+      "posted": "Posted 13h ago · 8 Dec",
       "order": 1
     },
     {
@@ -34,8 +34,25 @@
       "pay": "",
       "notes": "Remote podcast role at Mind The Product .",
       "publishedAt": "2026-12-08T11:56:26+00:00",
-      "posted": "Posted 2h ago · 8 Dec",
+      "posted": "Posted 13h ago · 8 Dec",
       "order": 2
+    },
+    {
+      "id": "ytc-377",
+      "title": "Creative Video Editor | Adam Curtis / Horses inspired",
+      "company": "Lost Things Found",
+      "source": "YT.Careers",
+      "url": "https://yt.careers/youtube-jobs/377",
+      "niche": [
+        "youtube"
+      ],
+      "type": "parttime",
+      "region": "world",
+      "pay": "$500 - $1000 depending on project",
+      "notes": "I’m looking to hire an editor for my YouTube channel, Lost Things Found. I make long-form essays covering history, philosophy, and personal memoir. I currently don’t have enough time to handle both sc",
+      "publishedAt": "2026-12-08T01:17:26.358663+00:00",
+      "posted": "Posted 1d ago · 8 Dec",
+      "order": 3
     },
     {
       "id": "twine-b9xag0",
@@ -50,9 +67,9 @@
       "region": "world",
       "pay": "Open to offers",
       "notes": "WE ARE HIRING MULTIPLE CONTENT & SOCIAL MEDIA ASSISTANTS 🇵🇭 Remote – Philippines We are looking for multiple talented, creative and motivated Content & Social Media Assistants to join our growing inte",
-      "publishedAt": "2026-12-08T11:17:38.108481+00:00",
-      "posted": "Posted 3h ago · 8 Dec",
-      "order": 3
+      "publishedAt": "2026-12-08T01:17:25.462292+00:00",
+      "posted": "Posted 1d ago · 8 Dec",
+      "order": 4
     },
     {
       "id": "twine-b9xbf0",
@@ -67,9 +84,9 @@
       "region": "world",
       "pay": "Open to offers",
       "notes": "Create a short, sensitive film documenting a woman’s life, personality, and favourite memories for her daughters and family. She has early-onset dementia, so the story should be handled with care. The",
-      "publishedAt": "2026-12-08T11:17:38.106540+00:00",
-      "posted": "Posted 3h ago · 8 Dec",
-      "order": 4
+      "publishedAt": "2026-12-08T01:17:25.459003+00:00",
+      "posted": "Posted 1d ago · 8 Dec",
+      "order": 5
     },
     {
       "id": "twine-b9xbj0",
@@ -85,60 +102,60 @@
       "region": "world",
       "pay": "Open to offers",
       "notes": "Edit full episodes of a California-based lifestyle and entertainment podcast into short-form clips. Independently identify funny, relatable and engaging moments, and create clips with strong hooks and",
-      "publishedAt": "2026-12-08T11:17:38.105521+00:00",
-      "posted": "Posted 3h ago · 8 Dec",
-      "order": 5
-    },
-    {
-      "id": "ytc-377",
-      "title": "Creative Video Editor | Adam Curtis / Horses inspired",
-      "company": "Lost Things Found",
-      "source": "YT.Careers",
-      "url": "https://yt.careers/youtube-jobs/377",
-      "niche": [
-        "youtube"
-      ],
-      "type": "parttime",
-      "region": "world",
-      "pay": "$500 - $1000 depending on project",
-      "notes": "I’m looking to hire an editor for my YouTube channel, Lost Things Found. I make long-form essays covering history, philosophy, and personal memoir. I currently don’t have enough time to handle both sc",
-      "publishedAt": "2026-12-08T01:17:38.779012+00:00",
-      "posted": "Posted 13h ago · 8 Dec",
+      "publishedAt": "2026-12-08T01:17:25.458067+00:00",
+      "posted": "Posted 1d ago · 8 Dec",
       "order": 6
     },
     {
-      "id": "twine-b9x9q0",
-      "title": "Social Media Video Editor for Food and Product Content",
+      "id": "twine-b9xd70",
+      "title": "Video Editor for a Short Project",
       "company": "Twine Client",
       "source": "Twine",
-      "url": "https://www.twine.net/projects/b9x9q0-urgent-social-media-video-editor-for-food-and-product-content-video-editor-remote-job",
+      "url": "https://www.twine.net/projects/b9xd70-urgent-video-editor-for-a-short-project-video-editor-remote-job",
       "niche": [
         "social"
       ],
       "type": "freelance",
       "region": "world",
       "pay": "Open to offers",
-      "notes": "Edit social media videos for a filmmaker and photographer specializing in food, restaurants, and product content. The project is fully remote and expected to take a few hours. Budget range: Prefer not",
-      "publishedAt": "2026-12-07T14:17:38.110252+00:00",
-      "posted": "Posted 1d ago · 7 Dec",
+      "notes": "Edit video footage for a remote project. The content, style, and deliverables can be agreed upon before work begins. The project is expected to take a few hours and can be completed fully remotely. Bu",
+      "publishedAt": "2026-12-08T01:17:25.457122+00:00",
+      "posted": "Posted 1d ago · 8 Dec",
       "order": 7
     },
     {
-      "id": "twine-b9x9x0",
-      "title": "Long-Form YouTube Video Editor",
+      "id": "twine-b9xef0",
+      "title": "AI Video Creator and Editor for Cinematic Promotional Content",
       "company": "Twine Client",
       "source": "Twine",
-      "url": "https://www.twine.net/projects/b9x9x0-urgent-long-form-youtube-video-editor-video-editor-remote-job",
+      "url": "https://www.twine.net/projects/b9xef0-urgent-ai-video-creator-and-editor-for-cinematic-promotional-content-video-editor-remote-job",
       "niche": [
         "youtube"
       ],
       "type": "freelance",
       "region": "world",
       "pay": "Open to offers",
-      "notes": "Edit a long-form video for YouTube, shaping the footage into a coherent finished video. The project is fully remote and is expected to take a few hours. Budget range: Prefer not to say Closes in 13 da",
-      "publishedAt": "2026-12-07T14:17:38.109689+00:00",
-      "posted": "Posted 1d ago · 7 Dec",
+      "notes": "Create high-quality cinematic promotional videos for an AI creative platform, developing a distinctive visual identity inspired by leading AI filmmaking platforms. The initial project is a paid trial",
+      "publishedAt": "2026-12-08T01:17:25.455216+00:00",
+      "posted": "Posted 1d ago · 8 Dec",
       "order": 8
+    },
+    {
+      "id": "twine-b9xej0",
+      "title": "UGC Video Editor for Short-Form Content",
+      "company": "Twine Client",
+      "source": "Twine",
+      "url": "https://www.twine.net/projects/b9xej0-urgent-ugc-video-editor-for-short-form-content-video-editor-remote-job",
+      "niche": [
+        "social"
+      ],
+      "type": "freelance",
+      "region": "world",
+      "pay": "Open to offers",
+      "notes": "Edit client-provided footage into professional 15–60 second UGC videos, adding captions, voiceovers, transitions, and music. The goal is to establish an ongoing working relationship. The work is fully",
+      "publishedAt": "2026-12-08T01:17:25.453650+00:00",
+      "posted": "Posted 1d ago · 8 Dec",
+      "order": 9
     },
     {
       "id": "twine-b9xa80",
@@ -153,9 +170,9 @@
       "region": "world",
       "pay": "Open to offers",
       "notes": "Edit video content for a long-term, ongoing project. Specific editing requirements and deliverables will be discussed as the work is defined. The work is fully remote. Budget range: Prefer not to say",
-      "publishedAt": "2026-12-07T14:17:38.109093+00:00",
-      "posted": "Posted 1d ago · 7 Dec",
-      "order": 9
+      "publishedAt": "2026-12-07T01:17:25.463175+00:00",
+      "posted": "Posted 2d ago · 7 Dec",
+      "order": 10
     },
     {
       "id": "twine-b9xaq0",
@@ -170,9 +187,9 @@
       "region": "world",
       "pay": "Open to offers",
       "notes": "Edit a music video using already-filmed footage from a professional mirrorless camera. The desired style is cinematic, emotional and atmospheric. Handle footage sequencing, cinematic colour grading, a",
-      "publishedAt": "2026-12-07T14:17:38.107729+00:00",
-      "posted": "Posted 1d ago · 7 Dec",
-      "order": 10
+      "publishedAt": "2026-12-07T01:17:25.461190+00:00",
+      "posted": "Posted 2d ago · 7 Dec",
+      "order": 11
     },
     {
       "id": "twine-b9xb70",
@@ -187,26 +204,8 @@
       "region": "world",
       "pay": "$500",
       "notes": "Budget: Approx. $500 Edit a long-form YouTube adventure vlog about a road trip around Oman. Review a little over six hours of raw footage, including driving and scenery, and shape it into a cohesive,",
-      "publishedAt": "2026-12-07T14:17:38.107130+00:00",
-      "posted": "Posted 1d ago · 7 Dec",
-      "order": 11
-    },
-    {
-      "id": "twine-b9x7g0",
-      "title": "Video Editor for Reels and Long-Form Video",
-      "company": "Twine Client",
-      "source": "Twine",
-      "url": "https://www.twine.net/projects/b9x7g0-urgent-video-editor-for-reels-and-long-form-video-video-editor-remote-job",
-      "niche": [
-        "social",
-        "youtube"
-      ],
-      "type": "freelance",
-      "region": "world",
-      "pay": "Open to offers",
-      "notes": "Edit reels and long-form video content. The work includes creating short-form reel edits alongside editing longer videos. This is a fully remote, part-time contract position. Hiring as For a client Hi",
-      "publishedAt": "2026-12-06T14:17:38.110853+00:00",
-      "posted": "Posted 2d ago · 6 Dec",
+      "publishedAt": "2026-12-07T01:17:25.460044+00:00",
+      "posted": "Posted 2d ago · 7 Dec",
       "order": 12
     },
     {
@@ -240,8 +239,8 @@
       "region": "world",
       "pay": "",
       "notes": "I’m a Charlotte, NC-based content creator launching a food-focused brand, CorporateChris, across YouTube, Instagram and TikTok. I’m looking for a dedicated video editor who wants to build a long-term",
-      "publishedAt": "2026-12-03T14:17:38.781153+00:00",
-      "posted": "Posted 5d ago · 3 Dec",
+      "publishedAt": "2026-12-03T01:17:26.362027+00:00",
+      "posted": "Posted 6d ago · 3 Dec",
       "order": 14
     },
     {
@@ -262,6 +261,23 @@
       "order": 15
     },
     {
+      "id": "ytc-367",
+      "title": "US-Based Video Editor / 2D Motion Designer",
+      "company": "Talon Fitness",
+      "source": "YT.Careers",
+      "url": "https://yt.careers/youtube-jobs/367",
+      "niche": [
+        "youtube"
+      ],
+      "type": "parttime",
+      "region": "world",
+      "pay": "",
+      "notes": "Overview I am seeking a long-form educational video editor and motion designer to become my go-to creative partner for Talon Fitness (~500k subscribers). There will be no raw footage to cut. You will",
+      "publishedAt": "2026-12-01T01:17:26.363687+00:00",
+      "posted": "Posted 8d ago · 1 Dec",
+      "order": 16
+    },
+    {
       "id": "wk-virtuhire-96a03558e5",
       "title": "Part-time Video Editor | UK Hours | 8 hrs per week",
       "company": "VirtuHire",
@@ -276,24 +292,7 @@
       "pay": "",
       "notes": "Verified active opening on VirtuHire's Workable ATS (South Africa).",
       "publishedAt": "2026-12-01T00:00:00+00:00",
-      "posted": "Posted 7d ago · 1 Dec",
-      "order": 16
-    },
-    {
-      "id": "ytc-367",
-      "title": "US-Based Video Editor / 2D Motion Designer",
-      "company": "Talon Fitness",
-      "source": "YT.Careers",
-      "url": "https://yt.careers/youtube-jobs/367",
-      "niche": [
-        "youtube"
-      ],
-      "type": "parttime",
-      "region": "world",
-      "pay": "",
-      "notes": "Overview I am seeking a long-form educational video editor and motion designer to become my go-to creative partner for Talon Fitness (~500k subscribers). There will be no raw footage to cut. You will",
-      "publishedAt": "2026-11-30T14:17:38.782349+00:00",
-      "posted": "Posted 8d ago · 30 Nov",
+      "posted": "Posted 8d ago · 1 Dec",
       "order": 17
     },
     {
@@ -314,23 +313,6 @@
       "order": 18
     },
     {
-      "id": "ytc-363",
-      "title": "VIDEO EDITOR",
-      "company": "Hiring Team",
-      "source": "YT.Careers",
-      "url": "https://yt.careers/youtube-jobs/363",
-      "niche": [
-        "youtube"
-      ],
-      "type": "parttime",
-      "region": "world",
-      "pay": "",
-      "notes": "WE ARE HIRING | Long-Form YouTube Video Editor | Remote | India Only [CLOSED] We are expanding our video production operations and looking for a skilled, disciplined and dependable video editor for lo",
-      "publishedAt": "2026-11-29T14:17:38.784394+00:00",
-      "posted": "Posted 9d ago · 29 Nov",
-      "order": 19
-    },
-    {
       "id": "ytc-365",
       "title": "gaming video editor",
       "company": "ZO!!!",
@@ -343,26 +325,26 @@
       "region": "world",
       "pay": "",
       "notes": "Gaming has always been something I enjoy, and one of my biggest goals is to grow my content and build a successful gaming channel. I want to make entertaining videos that people can watch, enjoy, and",
-      "publishedAt": "2026-11-29T14:17:38.783338+00:00",
-      "posted": "Posted 9d ago · 29 Nov",
-      "order": 20
+      "publishedAt": "2026-11-30T01:17:26.365183+00:00",
+      "posted": "Posted 9d ago · 30 Nov",
+      "order": 19
     },
     {
-      "id": "ytc-359",
-      "title": "Talented editor for the biggest GTA in real life project. CInematic editing",
-      "company": "Andrey Lysenko",
+      "id": "ytc-363",
+      "title": "VIDEO EDITOR",
+      "company": "Hiring Team",
       "source": "YT.Careers",
-      "url": "https://yt.careers/youtube-jobs/359",
+      "url": "https://yt.careers/youtube-jobs/363",
       "niche": [
         "youtube"
       ],
       "type": "parttime",
       "region": "world",
-      "pay": "ASAP $20K - $50K --> 11 days ago Apply -> We’re creating the biggest GTA in Real Life project featuring helicopters, speedboat chases, supercars, and cinematic action scenes. We want creative video editors to turn our action footage and behind-the-scenes moments into viral Instagram Reels. The main goal is virality. Reels & editing scope Create vertical Instagram Reels around 15–45 seconds, with strong hooks, engaging storytelling, sharp pacing, and great sound design. Edit organized, color-corrected footage supplied from multiple camera angles, with creative freedom to find the best edit. Current scene: helicopter versus speedboat chase. Optimize for virality, with a likely audience interested in GTA 6 and action scenes. ↗ Previous video ↗ Helicopter vs. speedboat scene - that we need to work on",
-      "notes": "We’re creating the biggest GTA in Real Life project featuring helicopters, speedboat chases, supercars, and cinematic action scenes. We want creative video editors to turn our action footage and behin",
-      "publishedAt": "2026-11-27T14:17:38.784814+00:00",
-      "posted": "Posted 11d ago · 27 Nov",
-      "order": 21
+      "pay": "",
+      "notes": "WE ARE HIRING | Long-Form YouTube Video Editor | Remote | India Only [CLOSED] We are expanding our video production operations and looking for a skilled, disciplined and dependable video editor for lo",
+      "publishedAt": "2026-11-29T01:17:26.366748+00:00",
+      "posted": "Posted 10d ago · 29 Nov",
+      "order": 20
     },
     {
       "id": "dj-growthub-video-editor-studi",
@@ -379,7 +361,7 @@
       "notes": "Video Editing Short-form Video AI Video Video Production Adobe Premiere Pro Capcut Davinci resolve User Generated Content Directing Budgeting Video Editor & Studio Production Assistant About the Role",
       "publishedAt": "2026-11-26T12:00:00+00:00",
       "posted": "Posted 12d ago · 26 Nov",
-      "order": 22
+      "order": 21
     },
     {
       "id": "wk-pavago-c303aad4f7",
@@ -396,8 +378,8 @@
       "pay": "",
       "notes": "Verified active opening on Pavago's Workable ATS (United States).",
       "publishedAt": "2026-11-26T00:00:00+00:00",
-      "posted": "Posted 12d ago · 26 Nov",
-      "order": 23
+      "posted": "Posted 13d ago · 26 Nov",
+      "order": 22
     },
     {
       "id": "hz-ec705b2e",
@@ -413,8 +395,8 @@
       "pay": "",
       "notes": "South Africa & global remote video editor opening via Pavago.",
       "publishedAt": "2026-11-26T00:00:00+00:00",
-      "posted": "Posted 12d ago · 26 Nov",
-      "order": 24
+      "posted": "Posted 13d ago · 26 Nov",
+      "order": 23
     }
   ]
 }
