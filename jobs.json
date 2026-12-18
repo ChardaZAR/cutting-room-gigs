@@ -14,7 +14,7 @@
       "region": "world",
       "pay": "Open to offers",
       "notes": "Edit wedding footage into reels, a teaser, and a highlight video for each wedding. The work is fully remote, with a duration of up to one week. Budget range: Prefer not to say Closes in 13 days Apply",
-      "publishedAt": "2026-12-17T02:15:26.573406+00:00",
+      "publishedAt": "2026-12-17T08:17:15.081071+00:00",
       "posted": "Posted 1d ago · 17 Dec",
       "order": 1
     },
@@ -31,7 +31,7 @@
       "region": "world",
       "pay": "Open to offers",
       "notes": "Edit multiple Instagram videos for an ongoing content workload. Edit and provide post-production for an upcoming feature-length documentary. The work is fully remote and expected to be long term and o",
-      "publishedAt": "2026-12-17T02:15:26.572370+00:00",
+      "publishedAt": "2026-12-17T08:17:15.080281+00:00",
       "posted": "Posted 1d ago · 17 Dec",
       "order": 2
     },
@@ -49,7 +49,7 @@
       "region": "world",
       "pay": "Open to offers",
       "notes": "Edit videos for a YouTube channel using clean cuts, basic captions, and occasional light zooms. The editing style should be simple and unfussy. The project starts with a short test edit, with potentia",
-      "publishedAt": "2026-12-17T02:15:26.570308+00:00",
+      "publishedAt": "2026-12-17T08:17:15.078646+00:00",
       "posted": "Posted 1d ago · 17 Dec",
       "order": 3
     },
@@ -66,7 +66,7 @@
       "region": "world",
       "pay": "Open to offers",
       "notes": "Edit videos for a YouTube channel using clean cuts, basic captions, and occasional light zooms. The editing style should be simple and budget-friendly, with no elaborate effects required. The project",
-      "publishedAt": "2026-12-17T02:15:26.569259+00:00",
+      "publishedAt": "2026-12-17T08:17:15.077876+00:00",
       "posted": "Posted 1d ago · 17 Dec",
       "order": 4
     },
@@ -83,7 +83,7 @@
       "region": "world",
       "pay": "Open to offers",
       "notes": "Edit straightforward talking-head and narration-based videos for a new YouTube channel, The Inner Proof. The work includes clean cuts, occasional images or video inserts, simple text overlays, and bas",
-      "publishedAt": "2026-12-17T02:15:26.567132+00:00",
+      "publishedAt": "2026-12-17T08:17:15.076289+00:00",
       "posted": "Posted 1d ago · 17 Dec",
       "order": 5
     },
@@ -100,7 +100,7 @@
       "region": "world",
       "pay": "Open to offers",
       "notes": "Edit a 30-second video for a single, fully remote project. The work is expected to take a few hours. Complete the video within four working days. Budget range: Micro Project Hiring as Individual Hirin",
-      "publishedAt": "2026-12-17T02:15:26.565484+00:00",
+      "publishedAt": "2026-12-17T08:17:15.075059+00:00",
       "posted": "Posted 1d ago · 17 Dec",
       "order": 6
     },
@@ -123,24 +123,6 @@
       "order": 7
     },
     {
-      "id": "ytc-392",
-      "title": "HIRING | Freelance Motion Graphics & Video Editor",
-      "company": "The Business Within",
-      "source": "YT.Careers",
-      "url": "https://yt.careers/youtube-jobs/392",
-      "niche": [
-        "social",
-        "youtube"
-      ],
-      "type": "parttime",
-      "region": "world",
-      "pay": "",
-      "notes": "We are building faceless YouTube channel exploring hidden business models, global brands, industries and fascinating business stories. We are looking for a creative and reliable freelance video editor",
-      "publishedAt": "2026-12-16T02:15:27.077883+00:00",
-      "posted": "Posted 2d ago · 16 Dec",
-      "order": 8
-    },
-    {
       "id": "ytc-393",
       "title": "video editor",
       "company": "Messypack",
@@ -153,9 +135,9 @@
       "region": "world",
       "pay": "",
       "notes": "I'm looking for a talented and creative Youtube video editor to work with me and my growing gaming channel. My content primarily focuses on The Legend of Zelda: Ocarina of Time Randomizer/challenge ru",
-      "publishedAt": "2026-12-16T02:15:27.077175+00:00",
+      "publishedAt": "2026-12-16T08:17:15.568128+00:00",
       "posted": "Posted 2d ago · 16 Dec",
-      "order": 9
+      "order": 8
     },
     {
       "id": "ytc-394",
@@ -170,9 +152,9 @@
       "region": "world",
       "pay": "$50",
       "notes": "I'm looking for a reliable video editor to edit long-form gaming videos for my YouTube channel, mcsnail. The editing doesn't need to be overly complicated or as heavily edited as some of my previous w",
-      "publishedAt": "2026-12-16T02:15:27.076252+00:00",
+      "publishedAt": "2026-12-16T08:17:15.567392+00:00",
       "posted": "Posted 2d ago · 16 Dec",
-      "order": 10
+      "order": 9
     },
     {
       "id": "dj-thrivemarket-contract-video-edi",
@@ -189,6 +171,24 @@
       "notes": "Ads Video Direct Response Tiktok Motion Graphics Video Editing Contract Video Editor, Paid Ads (Performance) About Thrive Market Thrive Market was founded in 2014 with a mission to make healthy and su",
       "publishedAt": "2026-12-15T12:00:00+00:00",
       "posted": "Posted 2d ago · 15 Dec",
+      "order": 10
+    },
+    {
+      "id": "ytc-392",
+      "title": "HIRING | Freelance Motion Graphics & Video Editor",
+      "company": "The Business Within",
+      "source": "YT.Careers",
+      "url": "https://yt.careers/youtube-jobs/392",
+      "niche": [
+        "social",
+        "youtube"
+      ],
+      "type": "parttime",
+      "region": "world",
+      "pay": "",
+      "notes": "We are building faceless YouTube channel exploring hidden business models, global brands, industries and fascinating business stories. We are looking for a creative and reliable freelance video editor",
+      "publishedAt": "2026-12-15T08:17:15.568686+00:00",
+      "posted": "Posted 3d ago · 15 Dec",
       "order": 11
     },
     {
@@ -221,7 +221,7 @@
       "region": "world",
       "pay": "",
       "notes": "About the channel Mystery Fashionist is a fashion series. In each episode we visit a city, meet locals and designers, and have each person show us their fave 5 fashion pieces. The project NO AI We're",
-      "publishedAt": "2026-12-14T02:15:27.080081+00:00",
+      "publishedAt": "2026-12-14T08:17:15.570462+00:00",
       "posted": "Posted 4d ago · 14 Dec",
       "order": 13
     },
@@ -238,8 +238,8 @@
       "region": "world",
       "pay": "€30 per video + performance bonuses",
       "notes": "Hey! I'm WayPov, the creator behind WayPov, a YouTube channel with over 23,000 subscribers and 25 million total views. I'm looking for a Minecraft video editor who's interested in growing alongside my",
-      "publishedAt": "2026-12-13T02:15:27.082131+00:00",
-      "posted": "Posted 5d ago · 13 Dec",
+      "publishedAt": "2026-12-12T08:17:15.572156+00:00",
+      "posted": "Posted 6d ago · 12 Dec",
       "order": 14
     },
     {
@@ -274,7 +274,7 @@
       "pay": "",
       "notes": "Remote podcast role at Companion.",
       "publishedAt": "2026-12-11T03:06:56+00:00",
-      "posted": "Posted 6d ago · 11 Dec",
+      "posted": "Posted 7d ago · 11 Dec",
       "order": 16
     },
     {
