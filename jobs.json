@@ -15,7 +15,7 @@
       "region": "world",
       "pay": "Open to offers",
       "notes": "Azimi Enterprises LLC | Azimi Unscripted Full-time, long-term contract | Fully remote ABOUT AZIMI UNSCRIPTED Azimi Unscripted is a growing digital media brand bringing together cinematography, food, s",
-      "publishedAt": "2026-12-28T02:22:22.782656+00:00",
+      "publishedAt": "2026-12-28T10:51:38.517471+00:00",
       "posted": "Posted 1d ago · 28 Dec",
       "order": 1
     },
@@ -32,7 +32,7 @@
       "region": "world",
       "pay": "Open to offers",
       "notes": "About SurgeON SurgeON is an international medical education platform that collaborates with leading clinicians, researchers and specialists worldwide to create and share high-quality educational conte",
-      "publishedAt": "2026-12-27T02:22:22.784982+00:00",
+      "publishedAt": "2026-12-27T10:51:38.519037+00:00",
       "posted": "Posted 2d ago · 27 Dec",
       "order": 2
     },
@@ -49,7 +49,7 @@
       "region": "world",
       "pay": "Open to offers",
       "notes": "Hi, I’m Dini, based in Indonesia, specialist in short-form video editing. My Skills - Video Editing: Short-form video editing, talking head editing, UGC/DTC-style ads, take selection, multi-camera syn",
-      "publishedAt": "2026-12-27T02:22:22.783950+00:00",
+      "publishedAt": "2026-12-27T10:51:38.518369+00:00",
       "posted": "Posted 2d ago · 27 Dec",
       "order": 3
     },
@@ -125,23 +125,6 @@
       "order": 7
     },
     {
-      "id": "ytc-393",
-      "title": "video editor",
-      "company": "Messypack",
-      "source": "YT.Careers",
-      "url": "https://yt.careers/youtube-jobs/393",
-      "niche": [
-        "youtube"
-      ],
-      "type": "parttime",
-      "region": "world",
-      "pay": "",
-      "notes": "I'm looking for a talented and creative Youtube video editor to work with me and my growing gaming channel. My content primarily focuses on The Legend of Zelda: Ocarina of Time Randomizer/challenge ru",
-      "publishedAt": "2026-12-16T02:22:23.390470+00:00",
-      "posted": "Posted 13d ago · 16 Dec",
-      "order": 8
-    },
-    {
       "id": "ytc-394",
       "title": "Gaming Video Editor",
       "company": "Mcsnail",
@@ -154,9 +137,9 @@
       "region": "world",
       "pay": "$50",
       "notes": "I'm looking for a reliable video editor to edit long-form gaming videos for my YouTube channel, mcsnail. The editing doesn't need to be overly complicated or as heavily edited as some of my previous w",
-      "publishedAt": "2026-12-16T02:22:23.389813+00:00",
+      "publishedAt": "2026-12-16T10:51:39.031154+00:00",
       "posted": "Posted 13d ago · 16 Dec",
-      "order": 9
+      "order": 8
     },
     {
       "id": "dj-thrivemarket-contract-video-edi",
@@ -173,6 +156,23 @@
       "notes": "Ads Video Direct Response Tiktok Motion Graphics Video Editing Contract Video Editor, Paid Ads (Performance) About Thrive Market Thrive Market was founded in 2014 with a mission to make healthy and su",
       "publishedAt": "2026-12-15T12:00:00+00:00",
       "posted": "Posted 13d ago · 15 Dec",
+      "order": 9
+    },
+    {
+      "id": "ytc-393",
+      "title": "video editor",
+      "company": "Messypack",
+      "source": "YT.Careers",
+      "url": "https://yt.careers/youtube-jobs/393",
+      "niche": [
+        "youtube"
+      ],
+      "type": "parttime",
+      "region": "world",
+      "pay": "",
+      "notes": "I'm looking for a talented and creative Youtube video editor to work with me and my growing gaming channel. My content primarily focuses on The Legend of Zelda: Ocarina of Time Randomizer/challenge ru",
+      "publishedAt": "2026-12-15T10:51:39.031635+00:00",
+      "posted": "Posted 14d ago · 15 Dec",
       "order": 10
     }
   ]
