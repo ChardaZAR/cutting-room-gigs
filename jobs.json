@@ -2,6 +2,40 @@
   "sweepDate": "31 Dec 2026",
   "jobs": [
     {
+      "id": "twine-b9z130",
+      "title": "Video Editor for Personal Brand Reels",
+      "company": "Twine Client",
+      "source": "Twine",
+      "url": "https://www.twine.net/projects/b9z130-urgent-video-editor-for-personal-brand-reels-video-editor-remote-job",
+      "niche": [
+        "social"
+      ],
+      "type": "freelance",
+      "region": "world",
+      "pay": "Open to offers",
+      "notes": "Edit four Reels for a travel industry personal brand. The client will create and record the content; the editor will shape it into engaging videos. Bring marketing ideas that help connect with the aud",
+      "publishedAt": "2026-12-31T15:40:21.948685+00:00",
+      "posted": "Posted 3h ago · 31 Dec",
+      "order": 1
+    },
+    {
+      "id": "twine-b9z140",
+      "title": "Video Editor for Travel Personal Brand Reels",
+      "company": "Twine Client",
+      "source": "Twine",
+      "url": "https://www.twine.net/projects/b9z140-urgent-video-editor-for-travel-personal-brand-reels-video-editor-remote-job",
+      "niche": [
+        "social"
+      ],
+      "type": "freelance",
+      "region": "world",
+      "pay": "Open to offers",
+      "notes": "Edit four Reels as a paid trial for a travel industry personal brand. The client will create and record the content; bring marketing ideas that help connect with the audience and generate sales. The w",
+      "publishedAt": "2026-12-31T15:40:21.947087+00:00",
+      "posted": "Posted 3h ago · 31 Dec",
+      "order": 2
+    },
+    {
       "id": "ytc-408",
       "title": "Video Editor & Social Media Manager",
       "company": "Ticcups with Dr. Bhavika",
@@ -14,26 +48,9 @@
       "region": "world",
       "pay": "",
       "notes": "Ticcups with Dr. Bhavika | Full-time | Remote across India (India time zone) | No filming required For Season 2 of Ticcups with Dr. Bhavika, we're looking for someone who knows when to cut to a reacti",
-      "publishedAt": "2026-12-30T19:43:52.379835+00:00",
-      "posted": "Posted 15h ago · 30 Dec",
-      "order": 1
-    },
-    {
-      "id": "ytc-405",
-      "title": "Gaming Personality Video Editor (Tommyinnit / Markiplier style)",
-      "company": "Captain Cliff VR",
-      "source": "YT.Careers",
-      "url": "https://yt.careers/youtube-jobs/405",
-      "niche": [
-        "youtube"
-      ],
-      "type": "parttime",
-      "region": "world",
-      "pay": "30€ per video",
-      "notes": "Hi, I'm looking for a part time video editor to help out with my gaming aviation videos. My editing style is like a mix of TommyInnit/Markiplier/Jacksepticeye while mainly focusing on authenticity and",
-      "publishedAt": "2026-12-29T10:43:52.381532+00:00",
-      "posted": "Posted 2d ago · 29 Dec",
-      "order": 2
+      "publishedAt": "2026-12-30T19:40:22.451165+00:00",
+      "posted": "Posted 23h ago · 30 Dec",
+      "order": 3
     },
     {
       "id": "twine-b9yx50",
@@ -48,9 +65,9 @@
       "region": "world",
       "pay": "Open to offers",
       "notes": "Edit corporate films, brand videos, advertisements, and social media content for an advertising and creative production company. The role is ongoing and requires 1–2 years of video editing experience.",
-      "publishedAt": "2026-12-29T10:43:51.639612+00:00",
+      "publishedAt": "2026-12-29T18:40:21.949770+00:00",
       "posted": "Posted 2d ago · 29 Dec",
-      "order": 3
+      "order": 4
     },
     {
       "id": "twine-b9yuh0",
@@ -66,9 +83,9 @@
       "region": "world",
       "pay": "Open to offers",
       "notes": "Azimi Enterprises LLC | Azimi Unscripted Full-time, long-term contract | Fully remote ABOUT AZIMI UNSCRIPTED Azimi Unscripted is a growing digital media brand bringing together cinematography, food, s",
-      "publishedAt": "2026-12-28T10:43:51.641507+00:00",
+      "publishedAt": "2026-12-28T18:40:21.951177+00:00",
       "posted": "Posted 3d ago · 28 Dec",
-      "order": 4
+      "order": 5
     },
     {
       "id": "wk-pavago-38c93d9d3e",
@@ -86,7 +103,7 @@
       "notes": "Verified active opening on Pavago's Workable ATS (South Africa).",
       "publishedAt": "2026-12-23T00:00:00+00:00",
       "posted": "Posted 8d ago · 23 Dec",
-      "order": 5
+      "order": 6
     },
     {
       "id": "hz-f63ac3ea",
@@ -103,7 +120,7 @@
       "notes": "South Africa & global remote video editor opening via Pavago.",
       "publishedAt": "2026-12-23T00:00:00+00:00",
       "posted": "Posted 8d ago · 23 Dec",
-      "order": 6
+      "order": 7
     },
     {
       "id": "hz-051a0467",
@@ -121,7 +138,7 @@
       "notes": "About the Role Awe Inspired is looking for a full-time, remote video editor based outside the US to help scale our video program as we create more content than ever across the brand. You'll edit",
       "publishedAt": "2026-12-22T22:51:47+00:00",
       "posted": "Posted 8d ago · 22 Dec",
-      "order": 7
+      "order": 8
     }
   ]
 }
